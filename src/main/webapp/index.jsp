@@ -1,5 +1,5 @@
 <html>
 <body>
-<h2>Hello WElcome to DevOps environment!</h2>
+<h2>Welcome to AWS </h2>
 </body>
 </html>
